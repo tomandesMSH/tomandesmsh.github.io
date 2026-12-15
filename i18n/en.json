@@ -23,7 +23,7 @@
   "pCustomAutoplay": " - A tool that edits the Windows AutoPlay registry for you (Python)",
   "pSoundpad": " - A second keyboard as a soundboard for Soundpad. (C#)",
   "pClipThat": " - A replacement for the Windows 11 clipboard history. (Python)",
-  "pKeyboardHero": " - A web app for art school pupils that gets children to practise their instrument at home regularly, in a playful way. (TypeScript)",
+  "pKeyboardHero": " - A web app for music school pupils that gets children to practise their instrument regularly, in a playful way. Pupils record their practice, the teacher listens and grades it. (TypeScript)",
   "pCompendium": " - The complete Compendium from Persona 3 Reload. (HTML, JS)",
   "pNeofetch": " - An animated neofetch-style card for a GitHub profile README. (Python, JS)",
   "pP3rp": " - A second portfolio in the style of Persona 3 Reload. (HTML, CSS, JS)",
@@ -76,5 +76,7 @@
   "sortDate": "Date",
   "sortDifficulty": "Difficulty",
   "sortName": "Name",
-  "sortReverse": "Reverse the order"
+  "sortReverse": "Reverse the order",
+  "tour": "Tour",
+  "pMuzio": " - The predecessor of JáMuzikant, on hold."
 }
