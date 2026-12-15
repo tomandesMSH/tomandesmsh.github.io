@@ -77,6 +77,7 @@
   "sortDifficulty": "Difficulty",
   "sortName": "Name",
   "sortReverse": "Reverse the order",
+  "pKirk": " - A daily game for IT people, in Czech: 7 IT questions, 25 seconds each. The rarer the correct answer, the more points. With leaderboards, an endless mode and an archive. (TypeScript, Supabase)",
   "pUsmPlugins": " - Plugins that add support for individual games.",
   "pUsm": " - A save manager for single-player games: edit values, compare changes and get automatic git backups before every launch. (Rust, Tauri, React)",
   "pReplayGuard": " - Checks that NVIDIA Instant Replay is recording sound and restarts the NVIDIA App when it isn't. (Rust)",
