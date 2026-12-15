@@ -85,6 +85,7 @@
   "pGitPulse": " - Git repository analysis: who owns which code, where the risky spots are and when people work. Output in the terminal and as an interactive HTML report. (Python)",
   "pNtfyWrapper": " - A terminal app for sending commands to the ESP32. (Python)",
   "pEsp32Wol": " - Turns a PC on and off remotely over ntfy. An ESP32-C3 \"presses\" the power button, so no Wake-on-LAN support is needed. (C++)",
+  "pUsbHolder": " - A 3D model of a holder for USB flash drives and SD cards, with a preview in the browser. (Blender, three.js)",
   "pKasparust": " - KASPAR rewritten in Rust. (Rust, Slint)",
   "tour": "Tour",
   "pMuzio": " - The predecessor of JáMuzikant, on hold."
