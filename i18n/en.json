@@ -9,7 +9,7 @@
   "tagline": "I fix what shouldn't be broken,<br>and make what should have been made long ago..",
   "scrollDown": "Scroll down",
   "aboutTitle": "About me",
-  "aboutText": "I'm a student at SOŠ EDUCAnet Brno, interested in programming, hardware and looking after operating systems. I mostly write Windows tools in C# and Python, web apps in HTML/JS/TS and game mods. I like solving problems, however big or small - whether it's a clogged-up Windows or a mod for a game long forgotten. I enjoy working in Inkscape, Photoshop, Paint.NET and Blender, and looking after and building computers. At home I run an Ubuntu server with Jellyfin and CasaOS, where I try out Linux and networking; on the desktop I use Tiny11 and CachyOS.",
+  "aboutText": "I'm a student at SOŠ EDUCAnet Brno, interested in programming, hardware and looking after operating systems. I mostly write Windows tools in C#, Rust and Python, web apps in HTML/JS/TS and game mods. I like solving problems, however big or small - whether it's a clogged-up Windows or a mod for a game long forgotten. I enjoy working in Inkscape, Photoshop, Paint.NET and Blender, and looking after and building computers. At home I run an Ubuntu server with Jellyfin and CasaOS, where I try out Linux and networking; on the desktop I use Tiny11 and CachyOS.",
   "projectsTitle": "Projects",
   "webProjects": "Web projects",
   "games": "Games and mods",
