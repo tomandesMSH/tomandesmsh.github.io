@@ -77,6 +77,7 @@
   "sortDifficulty": "Difficulty",
   "sortName": "Name",
   "sortReverse": "Reverse the order",
+  "pKasparust": " - KASPAR rewritten in Rust. (Rust, Slint)",
   "tour": "Tour",
   "pMuzio": " - The predecessor of JáMuzikant, on hold."
 }
