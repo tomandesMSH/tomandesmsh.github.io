@@ -77,6 +77,7 @@
   "sortDifficulty": "Difficulty",
   "sortName": "Name",
   "sortReverse": "Reverse the order",
+  "pSayo": " - A tray app for SayoDevice macro pads. Switches key profiles by the active window, for example for osu! and Geometry Dash. (C#)",
   "pRepoActivity": " - A GitHub-style contribution calendar for any single repository, with statistics. (HTML, JS)",
   "pGitPulse": " - Git repository analysis: who owns which code, where the risky spots are and when people work. Output in the terminal and as an interactive HTML report. (Python)",
   "pNtfyWrapper": " - A terminal app for sending commands to the ESP32. (Python)",
