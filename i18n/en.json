@@ -78,6 +78,8 @@
   "sortName": "Name",
   "sortReverse": "Reverse the order",
   "pRepoActivity": " - A GitHub-style contribution calendar for any single repository, with statistics. (HTML, JS)",
+  "pNtfyWrapper": " - A terminal app for sending commands to the ESP32. (Python)",
+  "pEsp32Wol": " - Turns a PC on and off remotely over ntfy. An ESP32-C3 \"presses\" the power button, so no Wake-on-LAN support is needed. (C++)",
   "pKasparust": " - KASPAR rewritten in Rust. (Rust, Slint)",
   "tour": "Tour",
   "pMuzio": " - The predecessor of JáMuzikant, on hold."
