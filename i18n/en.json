@@ -79,6 +79,7 @@
   "sortReverse": "Reverse the order",
   "pUsmPlugins": " - Plugins that add support for individual games.",
   "pUsm": " - A save manager for single-player games: edit values, compare changes and get automatic git backups before every launch. (Rust, Tauri, React)",
+  "pReplayGuard": " - Checks that NVIDIA Instant Replay is recording sound and restarts the NVIDIA App when it isn't. (Rust)",
   "pSayo": " - A tray app for SayoDevice macro pads. Switches key profiles by the active window, for example for osu! and Geometry Dash. (C#)",
   "pRepoActivity": " - A GitHub-style contribution calendar for any single repository, with statistics. (HTML, JS)",
   "pGitPulse": " - Git repository analysis: who owns which code, where the risky spots are and when people work. Output in the terminal and as an interactive HTML report. (Python)",
