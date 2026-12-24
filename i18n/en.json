@@ -89,5 +89,16 @@
   "pUsbHolder": " - A 3D model of a holder for USB flash drives and SD cards, with a preview in the browser. (Blender, three.js)",
   "pKasparust": " - KASPAR rewritten in Rust. (Rust, Slint)",
   "tour": "Tour",
-  "pMuzio": " - The predecessor of JáMuzikant, on hold."
+  "pMuzio": " - The predecessor of JáMuzikant, on hold.",
+  "tabWatches": "Watches",
+  "watchApps": "Watch apps (Zepp OS)",
+  "pSalina": " - Public transport departures in Brno and South Moravia: boards for your favourite stops and the next connections on your routes. Beta. (JavaScript)",
+  "pSkolaOn": " - A live school timetable from Škola OnLine: the current and next lesson, substitutions, cancelled lessons and school events. Works offline too. (JavaScript)",
+  "pSichta": " - Work shifts: a countdown to the next one, hours worked and the next 7 days. Shifts are entered by hand, from an iCal calendar or in its own Šichta language. (JavaScript)",
+  "pGithubProfile": " - Your GitHub profile on your wrist: the contribution heatmap, repositories and their build status. (JavaScript)",
+  "pHomelab": " - Home server status: CPU, RAM, disks, temperature, uptime and running Docker containers. (JavaScript, Python)",
+  "pTokenCheck": " - Claude plan usage: the 5-hour and weekly limits, time until they reset and whether you are over pace. (JavaScript)",
+  "pPcPower": " - Turns your PC on and off from your watch through the ESP32WOL board and ntfy. (JavaScript)",
+  "pStrangeVisitor": " - A spooky mod for Stardew Valley. Some nights a cat knocks on your door: it might scratch you, or offer you a deal. Contains jump scares. (C#, SMAPI)",
+  "pHacknet": " - A Hacknet mod: the terminal command \"ai\" advises you based on what is happening in your game. Uses free open models or one running on your own PC. (C#)"
 }

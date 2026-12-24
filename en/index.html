@@ -104,6 +104,7 @@
         <button type="button" class="project-tab" data-group="games" aria-pressed="false" data-i18n="tabGames">Games and mods</button>
         <button type="button" class="project-tab" data-group="windows" aria-pressed="false" data-i18n="tabWindows">Windows</button>
         <button type="button" class="project-tab" data-group="web" aria-pressed="false" data-i18n="tabWeb">Web</button>
+        <button type="button" class="project-tab" data-group="watches" aria-pressed="false" data-i18n="tabWatches">Watches</button>
         <button type="button" class="project-tab" data-group="utilities" aria-pressed="false" data-i18n="tabUtilities">Utilities</button>
         <label class="project-sort"><span data-i18n="sortBy">Sort:</span>
           <select id="projectSort">
@@ -119,6 +120,17 @@
       <div class="project-group" data-group="games">
       <h2 class="section-title" data-i18n="games">Games and mods</h2>
       <ul class="project-list">
+        <li data-date="2026-12-24" data-difficulty="3"><a href="https://github.com/tomandesMSH/A-Strange-Visitor-SV">a strange visitor</a><span data-i18n="pStrangeVisitor"> - A spooky mod for Stardew Valley. Some nights a cat knocks on your door: it might scratch you, or offer you a deal. Contains jump scares. (C#, SMAPI)</span>
+          <ul>
+            <li><a href="https://www.nexusmods.com/stardewvalley/mods/57671">Nexus Mods</a></li>
+            <li><a href="https://github.com/tomandesMSH/A-Strange-Visitor-SV/releases" data-i18n="download">Download</a></li>
+          </ul>
+        </li>
+        <li data-date="2026-12-18" data-difficulty="3"><a href="https://github.com/tomandesMSH/HACKNET-2027Edition">HACKNET-2027Edition</a><span data-i18n="pHacknet"> - A Hacknet mod: the terminal command "ai" advises you based on what is happening in your game. Uses free open models or one running on your own PC. (C#)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/HACKNET-2027Edition/releases/latest" data-i18n="download">Download</a></li>
+          </ul>
+        </li>
         <li data-date="2026-12-14" data-difficulty="4"><a href="https://kirk.tomandes.eu/">Kirk za Milion</a><span data-i18n="pKirk"> - A daily game for IT people, in Czech: 7 IT questions, 25 seconds each. The rarer the correct answer, the more points. With leaderboards, an endless mode and an archive. (TypeScript, Supabase)</span>
           <ul>
             <li><a href="https://github.com/tomandesMSH/Kirk-za-Milion">GitHub</a></li>
@@ -326,6 +338,68 @@
           <ul>
             <li><a href="https://github.com/tomandesMSH/tomandes-report">GitHub</a></li>
           </ul>
+        </li>
+      </ul>
+      </div>
+
+      <div class="project-group" data-group="watches">
+      <h2 class="section-title" data-i18n="watchApps">Watch apps (Zepp OS)</h2>
+      <ul class="project-list">
+        <li data-date="2026-12-20" data-difficulty="3"><a href="https://tomandes.eu/SalinaCheck-ZEPP/">SalinaCheck</a><span data-i18n="pSalina"> - Public transport departures in Brno and South Moravia: boards for your favourite stops and the next connections on your routes. Beta. (JavaScript)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/SalinaCheck-ZEPP">GitHub</a></li>
+          </ul>
+          <div class="project-shots">
+            <figure class="shot" data-label="screenshots/salinacheck-1.png"><img src="../screenshots/salinacheck-1.png" alt="SalinaCheck - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
+          </div>
+        </li>
+        <li data-date="2026-12-20" data-difficulty="3"><a href="https://tomandes.eu/SkolaOnHodinky-ZEPP/">SkolaOn</a><span data-i18n="pSkolaOn"> - A live school timetable from Škola OnLine: the current and next lesson, substitutions, cancelled lessons and school events. Works offline too. (JavaScript)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/SkolaOnHodinky-ZEPP">GitHub</a></li>
+          </ul>
+          <div class="project-shots">
+            <figure class="shot" data-label="screenshots/skolaon-1.png"><img src="../screenshots/skolaon-1.png" alt="SkolaOn - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
+          </div>
+        </li>
+        <li data-date="2026-12-20" data-difficulty="3"><a href="https://tomandes.eu/sichta-ZEPP/">Šichta</a><span data-i18n="pSichta"> - Work shifts: a countdown to the next one, hours worked and the next 7 days. Shifts are entered by hand, from an iCal calendar or in its own Šichta language. (JavaScript)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/sichta-ZEPP">GitHub</a></li>
+          </ul>
+          <div class="project-shots">
+            <figure class="shot" data-label="screenshots/sichta-1.png"><img src="../screenshots/sichta-1.png" alt="Šichta - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
+          </div>
+        </li>
+        <li data-date="2026-12-20" data-difficulty="3"><a href="https://tomandes.eu/GitHubProfile-ZEPP/">GitHub Profile</a><span data-i18n="pGithubProfile"> - Your GitHub profile on your wrist: the contribution heatmap, repositories and their build status. (JavaScript)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/GitHubProfile-ZEPP">GitHub</a></li>
+          </ul>
+          <div class="project-shots">
+            <figure class="shot" data-label="screenshots/github-profile-1.png"><img src="../screenshots/github-profile-1.png" alt="GitHub Profile - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
+          </div>
+        </li>
+        <li data-date="2026-12-20" data-difficulty="3"><a href="https://tomandes.eu/homelab-status-ZEPP/">Homelab Status</a><span data-i18n="pHomelab"> - Home server status: CPU, RAM, disks, temperature, uptime and running Docker containers. (JavaScript, Python)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/homelab-status-ZEPP">GitHub</a></li>
+          </ul>
+          <div class="project-shots">
+            <figure class="shot" data-label="screenshots/homelab-status-1.png"><img src="../screenshots/homelab-status-1.png" alt="Homelab Status - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
+          </div>
+        </li>
+        <li data-date="2026-12-20" data-difficulty="2"><a href="https://tomandes.eu/TokenCheck-ZEPP/">Token Check</a><span data-i18n="pTokenCheck"> - Claude plan usage: the 5-hour and weekly limits, time until they reset and whether you are over pace. (JavaScript)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/TokenCheck-ZEPP">GitHub</a></li>
+          </ul>
+          <div class="project-shots">
+            <figure class="shot" data-label="screenshots/token-check-1.png"><img src="../screenshots/token-check-1.png" alt="Token Check - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
+          </div>
+        </li>
+        <li data-date="2026-12-20" data-difficulty="2"><a href="https://tomandes.eu/ESP32WOL-ZEPP/">PC Power</a><span data-i18n="pPcPower"> - Turns your PC on and off from your watch through the ESP32WOL board and ntfy. (JavaScript)</span>
+          <ul>
+            <li><a href="https://github.com/tomandesMSH/ESP32WOL-ZEPP">GitHub</a></li>
+          </ul>
+          <div class="project-shots">
+            <figure class="shot" data-label="screenshots/pc-power-1.png"><img src="../screenshots/pc-power-1.png" alt="PC Power - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
+          </div>
         </li>
       </ul>
       </div>
