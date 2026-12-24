@@ -102,5 +102,13 @@
   "pStrangeVisitor": " - A spooky mod for Stardew Valley. Some nights a cat knocks on your door: it might scratch you, or offer you a deal. Contains jump scares. (C#, SMAPI)",
   "pHacknet": " - A Hacknet mod: the terminal command \"ai\" advises you based on what is happening in your game. Uses free open models or one running on your own PC. (C#)",
   "pPcPowerSub": " - Control it from a Zepp OS watch. (JavaScript)",
-  "pEsp32WolSub": " - The board this app controls."
+  "pEsp32WolSub": " - The board this app controls.",
+  "featured": "Featured",
+  "fUsm": "Edit, compare and automatically back up saves of single-player games. Plugins add support for more games. (Rust, Tauri, React)",
+  "fJamuzikant": "Makes practising an instrument playful. Pupils record, the teacher listens and grades. (TypeScript)",
+  "fKirk": "A daily IT quiz in Czech. The rarer the correct answer, the more points. (TypeScript, Supabase)",
+  "fKaspar": "A set of tools that removes what you don't want from Windows. (C#, WinUI 3)",
+  "fIsaac": "Two mods for The Binding of Isaac: share a run with one code, and statistics for all your runs. (Lua, TypeScript)",
+  "fEsp": "An ESP32 board that turns a PC on remotely, and an app that controls it from a watch. (C++, JavaScript)",
+  "fStrange": "A spooky mod for Stardew Valley. At night, someone knocks on your door. (C#, SMAPI)"
 }
