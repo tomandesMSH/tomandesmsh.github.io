@@ -1,8 +1,8 @@
 """Builds the English page en/index.html from the Czech index.html and i18n/en.json.
 
 The Czech texts live in index.html (edit them there), the English ones in i18n/en.json, keyed by the elements'
-data-i18n (plain text), data-i18n-html (with markup), data-i18n-aria (aria-label) and data-i18n-content (a meta
-tag's content). Run after changing either:  python tools/build-en.py
+data-i18n (plain text), data-i18n-html (with markup), data-i18n-aria (aria-label), data-i18n-alt (an
+image's alt) and data-i18n-content (a meta tag's content). Run after changing either:  python tools/build-en.py
 """
 import json
 import re
@@ -74,6 +74,7 @@ en = replace_content(html, 'data-i18n', escape_text)
 en = replace_content(en, 'data-i18n-html', lambda v: v)
 en = replace_attribute(en, 'data-i18n-aria', 'aria-label')
 en = replace_attribute(en, 'data-i18n-content', 'content')
+en = replace_attribute(en, 'data-i18n-alt', 'alt')
 
 # The page itself: language, addresses, the switch's pressed button.
 en = sub_once(en, '<html lang="cs">', '<html lang="en">')

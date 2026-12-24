@@ -382,6 +382,7 @@ footer {
 .social-link.discord { cursor: default; }
 
 /* ─── Gallery ────────────────────────────────────────────────────────────── */
+#gallery { margin-top: 5rem; }
 .gallery-row {
   margin-bottom: 2.5rem;
 }
@@ -478,14 +479,10 @@ footer {
   padding: 0.5rem 0.4rem;
   line-height: 1.4;
 }
-.gallery-item:not(:has(img)) {
-  aspect-ratio: 1 / 1;
-}
 .gallery-grid-certs {
   grid-template-columns: repeat(2, 1fr);
 }
-.gallery-grid-certs .gallery-item img,
-.gallery-grid-certs .gallery-item:not(:has(img)) {
+.gallery-grid-certs .gallery-item img {
   aspect-ratio: 919 / 617;
 }
 

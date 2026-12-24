@@ -93,7 +93,7 @@
 
     <section class="content-section reveal" id="about">
       <h1 class="page-title" data-i18n="aboutTitle">About me</h1>
-      <p class="about-text" data-i18n="aboutText">I'm a student at SOŠ EDUCAnet Brno, interested in programming, hardware and looking after operating systems. I mostly write Windows tools in C#, Rust and Python, web apps in HTML/JS/TS and game mods. I like solving problems, however big or small - whether it's a clogged-up Windows or a mod for a game long forgotten. I enjoy working in Inkscape, Photoshop, Paint.NET and Blender, and looking after and building computers. At home I run an Ubuntu server with Jellyfin and CasaOS, where I try out Linux and networking; on the desktop I use Tiny11 and CachyOS.</p>
+      <p class="about-text" data-i18n="aboutText">I'm a student at SOŠ EDUCAnet Brno, interested in programming, hardware and looking after operating systems. I mostly write Windows tools in C#, Rust and Python, web apps in HTML/JS/TS, game mods and Zepp OS watch apps. I like solving problems, however big or small - whether it's a clogged-up Windows or a mod for a game long forgotten. I enjoy working in Inkscape, Photoshop, Paint.NET and Blender, and looking after and building computers. Sometimes I add my own ESP32 hardware, for example to turn a PC on remotely. At home I run an Ubuntu server with Jellyfin and CasaOS, where I try out Linux and networking; on the desktop I use Tiny11 and CachyOS.</p>
     </section>
 
     <section class="content-section reveal" id="projects">
@@ -404,6 +404,7 @@
         <li data-date="2026-12-20" data-difficulty="2"><a href="https://tomandes.eu/ESP32WOL-ZEPP/">PC Power</a><span data-i18n="pPcPower"> - Turns your PC on and off from your watch through the ESP32WOL board and ntfy. (JavaScript)</span>
           <ul>
             <li><a href="https://github.com/tomandesMSH/ESP32WOL-ZEPP">GitHub</a></li>
+            <li><a href="https://github.com/tomandesMSH/ESP32WOL">ESP32WOL</a><span data-i18n="pEsp32WolSub"> - The board this app controls.</span></li>
           </ul>
           <div class="project-shots">
             <figure class="shot" data-label="screenshots/pc-power-1.png"><img src="../screenshots/pc-power-1.png" alt="PC Power - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
@@ -426,6 +427,7 @@
         </li>
         <li data-date="2026-11-27" data-difficulty="3"><a href="https://github.com/tomandesMSH/ESP32WOL">ESP32WOL</a><span data-i18n="pEsp32Wol"> - Turns a PC on and off remotely over ntfy. An ESP32-C3 "presses" the power button, so no Wake-on-LAN support is needed. (C++)</span>
           <ul>
+            <li><a href="https://tomandes.eu/ESP32WOL-ZEPP/">PC Power</a><span data-i18n="pPcPowerSub"> - Control it from a Zepp OS watch. (JavaScript)</span></li>
             <li><a href="https://github.com/tomandesMSH/ESP32WOL-ntfywrapper">ntfy wrapper</a><span data-i18n="pNtfyWrapper"> - A terminal app for sending commands to the ESP32. (Python)</span></li>
           </ul>
         </li>
@@ -476,22 +478,14 @@
     </section>
 
     <section class="content-section reveal" id="gallery">
-<pre>
-
-
-
-</pre>
       <h1 class="page-title" data-i18n="galleryTitle">Gallery</h1>
 
       <div class="gallery-row">
         <p class="gallery-caption" data-i18n="gCerts">Certificates</p>
         <div class="gallery-grid gallery-grid-certs">
           <figure class="gallery-item">
-            <img src="../gallery/fcc.png">
+            <img src="../gallery/fcc.png" alt="FreeCodeCamp &amp; Microsoft - C# certificate" data-i18n-alt="gFcc" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gFcc">FreeCodeCamp &amp; Microsoft - C# certificate</figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <figcaption class="gallery-item-caption"></figcaption>
           </figure>
         </div>
       </div>
@@ -500,19 +494,19 @@
         <p class="gallery-caption" data-i18n="gInkscape">Inkscape projects</p>
         <div class="gallery-grid">
           <figure class="gallery-item">
-            <img src="../gallery/lowpoly.png">
+            <img src="../gallery/lowpoly.png" alt="Lowpoly cat" data-i18n-alt="gCat" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gCat">Lowpoly cat</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="../gallery/lowpoly2.png">
+            <img src="../gallery/lowpoly2.png" alt="Lowpoly bird" data-i18n-alt="gBird" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gBird">Lowpoly bird</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="../gallery/vektor_pepsi.png">
+            <img src="../gallery/vektor_pepsi.png" alt="Pepsi logo, vector" data-i18n-alt="gPepsi" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gPepsi">Pepsi logo, vector</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="../gallery/vektor_spotify.png">
+            <img src="../gallery/vektor_spotify.png" alt="Spotify logo, vector" data-i18n-alt="gSpotify" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gSpotify">Spotify logo, vector</figcaption>
           </figure>
         </div>
@@ -523,7 +517,7 @@
         <div class="gallery-grid">
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQCiKZo5WYGnQ4Rug7zhQsLwAYxxiscKJKU7phMjOraJ2nM?e=vb5bHw" target="_blank" rel="noopener">
-              <img src="../gallery/ram_pptx.png">
+              <img src="../gallery/ram_pptx.png" alt="RAM, XMP/EXPO explained" data-i18n-alt="gRam" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -532,7 +526,7 @@
           </figure>
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQCLFAAi6cOlR4maG7xCAEmwAY0WkQRxt8jXWdoo5GlXFOE?e=uiuCNf" target="_blank" rel="noopener">
-              <img src="../gallery/gpu_pptx.png">
+              <img src="../gallery/gpu_pptx.png" alt="GPU, the basics explained" data-i18n-alt="gGpu" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -541,7 +535,7 @@
           </figure>
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQCBzBGrVF7KRbYt3qQC0U9FATTZX_7_RRV5H0vXKNuFR4Y?e=J2bcev" target="_blank" rel="noopener">
-              <img src="../gallery/win_pptx.png">
+              <img src="../gallery/win_pptx.png" alt="Windows 11 + Defender" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -550,7 +544,7 @@
           </figure>
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQBzagTMQD7YSZr2rBlPC4JqAdPoia--Ucp5y4Dl-h44uxk?e=j2452u" target="_blank" rel="noopener">
-              <img src="../gallery/win2_pptx.png">
+              <img src="../gallery/win2_pptx.png" alt="How Windows 11 makes money" data-i18n-alt="gMonetize" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -565,7 +559,7 @@
         <div class="gallery-grid">
           <figure class="gallery-item">
             <a class="gallery-link" href="https://github.com/tomandesMSH/Yaroslav-and-Esau" target="_blank" rel="noopener">
-              <img src="../gallery/yae.png">
+              <img src="../gallery/yae.png" alt="A game in Construct3" data-i18n-alt="gConstruct" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="GitHub">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -573,14 +567,8 @@
             <figcaption class="gallery-item-caption" data-i18n="gConstruct">A game in Construct3</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="../gallery/cisco.png">
+            <img src="../gallery/cisco.png" alt="Packet Tracer" loading="lazy">
             <figcaption class="gallery-item-caption">Packet Tracer</figcaption>
-          </figure>
-          <figure class="gallery-item"> 
-            <figcaption class="gallery-item-caption"></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <figcaption class="gallery-item-caption"></figcaption>
           </figure>
         </div>
       </div>

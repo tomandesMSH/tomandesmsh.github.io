@@ -93,9 +93,9 @@
       <h1 class="page-title" data-i18n="aboutTitle">O mně</h1>
       <p class="about-text" data-i18n="aboutText">
         Jsem student SOŠ EDUCAnet Brno se zájmem o programování, hardware a správu operačních systémů.
-        Píšu hlavně nástroje pro Windows v C#, Rustu a Pythonu, webové aplikace v HTML/JS/TS a mody do her.
+        Píšu hlavně nástroje pro Windows v C#, Rustu a Pythonu, webové aplikace v HTML/JS/TS, mody do her a aplikace pro hodinky se Zepp OS.
         Baví mě řešit problémy, bez ohledu jak moc podstatné jsou, ať už jde o zahleněný Windows nebo modifikace do hry, která je už dávno časem zapomenuta.
-        Baví mě práce v Inkscape, Photoshopu, Paint.Net-u, Blenderu a správa či stavba počítačů.
+        Baví mě práce v Inkscape, Photoshopu, Paint.Net-u, Blenderu a správa či stavba počítačů. Občas k tomu připojím i vlastní hardware s ESP32, třeba na zapínání počítače na dálku.
         Doma mi běží Ubuntu server s Jellyfinem a CasaOS, na kterém si zkouším věci kolem Linuxu a sítí; na desktopu používám Tiny11 a CachyOS.
       </p>
     </section>
@@ -408,6 +408,7 @@
         <li data-date="2026-12-20" data-difficulty="2"><a href="https://tomandes.eu/ESP32WOL-ZEPP/">PC Power</a><span data-i18n="pPcPower"> - Zapínání a vypínání počítače z hodinek přes desku ESP32WOL a ntfy. (JavaScript)</span>
           <ul>
             <li><a href="https://github.com/tomandesMSH/ESP32WOL-ZEPP">GitHub</a></li>
+            <li><a href="https://github.com/tomandesMSH/ESP32WOL">ESP32WOL</a><span data-i18n="pEsp32WolSub"> - Deska, kterou aplikace ovládá.</span></li>
           </ul>
           <div class="project-shots">
             <figure class="shot" data-label="screenshots/pc-power-1.png"><img src="screenshots/pc-power-1.png" alt="PC Power - screenshot 1" loading="lazy" onerror="this.remove()"></figure>
@@ -430,6 +431,7 @@
         </li>
         <li data-date="2026-11-27" data-difficulty="3"><a href="https://github.com/tomandesMSH/ESP32WOL">ESP32WOL</a><span data-i18n="pEsp32Wol"> - Zapínání a vypínání počítače na dálku přes ntfy. ESP32-C3 „zmáčkne“ tlačítko napájení, takže nepotřebuje podporu Wake-on-LAN. (C++)</span>
           <ul>
+            <li><a href="https://tomandes.eu/ESP32WOL-ZEPP/">PC Power</a><span data-i18n="pPcPowerSub"> - Ovládání z hodinek se Zepp OS. (JavaScript)</span></li>
             <li><a href="https://github.com/tomandesMSH/ESP32WOL-ntfywrapper">ntfy wrapper</a><span data-i18n="pNtfyWrapper"> - Terminálová aplikace pro posílání příkazů do ESP32. (Python)</span></li>
           </ul>
         </li>
@@ -480,22 +482,14 @@
     </section>
 
     <section class="content-section reveal" id="gallery">
-<pre>
-
-
-
-</pre>
       <h1 class="page-title" data-i18n="galleryTitle">Galerie</h1>
 
       <div class="gallery-row">
         <p class="gallery-caption" data-i18n="gCerts">Certifikáty</p>
         <div class="gallery-grid gallery-grid-certs">
           <figure class="gallery-item">
-            <img src="gallery/fcc.png">
+            <img src="gallery/fcc.png" alt="FreeCodeCamp &amp; Microsoft - C# certifikát" data-i18n-alt="gFcc" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gFcc">FreeCodeCamp & Microsoft - C# certifikát</figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <figcaption class="gallery-item-caption"></figcaption>
           </figure>
         </div>
       </div>
@@ -504,19 +498,19 @@
         <p class="gallery-caption" data-i18n="gInkscape">Projekty v Inkscape</p>
         <div class="gallery-grid">
           <figure class="gallery-item">
-            <img src="gallery/lowpoly.png">
+            <img src="gallery/lowpoly.png" alt="Lowpoly kočka" data-i18n-alt="gCat" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gCat">Lowpoly kočka</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="gallery/lowpoly2.png">
+            <img src="gallery/lowpoly2.png" alt="Lowpoly ptáček" data-i18n-alt="gBird" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gBird">Lowpoly ptáček</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="gallery/vektor_pepsi.png">
+            <img src="gallery/vektor_pepsi.png" alt="Vektor logo Pepsi" data-i18n-alt="gPepsi" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gPepsi">Vektor logo Pepsi</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="gallery/vektor_spotify.png">
+            <img src="gallery/vektor_spotify.png" alt="Vektor logo Spotify" data-i18n-alt="gSpotify" loading="lazy">
             <figcaption class="gallery-item-caption" data-i18n="gSpotify">Vektor logo Spotify</figcaption>
           </figure>
         </div>
@@ -527,7 +521,7 @@
         <div class="gallery-grid">
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQCiKZo5WYGnQ4Rug7zhQsLwAYxxiscKJKU7phMjOraJ2nM?e=vb5bHw" target="_blank" rel="noopener">
-              <img src="gallery/ram_pptx.png">
+              <img src="gallery/ram_pptx.png" alt="RAM, vysvětlení XMP/EXPO" data-i18n-alt="gRam" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -536,7 +530,7 @@
           </figure>
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQCLFAAi6cOlR4maG7xCAEmwAY0WkQRxt8jXWdoo5GlXFOE?e=uiuCNf" target="_blank" rel="noopener">
-              <img src="gallery/gpu_pptx.png">
+              <img src="gallery/gpu_pptx.png" alt="GPU, vysvětlení základů" data-i18n-alt="gGpu" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -545,7 +539,7 @@
           </figure>
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQCBzBGrVF7KRbYt3qQC0U9FATTZX_7_RRV5H0vXKNuFR4Y?e=J2bcev" target="_blank" rel="noopener">
-              <img src="gallery/win_pptx.png">
+              <img src="gallery/win_pptx.png" alt="Windows 11 + Defender" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -554,7 +548,7 @@
           </figure>
           <figure class="gallery-item">
             <a class="gallery-link" href="https://1drv.ms/p/c/a63918c99464a3e6/IQBzagTMQD7YSZr2rBlPC4JqAdPoia--Ucp5y4Dl-h44uxk?e=j2452u" target="_blank" rel="noopener">
-              <img src="gallery/win2_pptx.png">
+              <img src="gallery/win2_pptx.png" alt="Monetizace Windows 11" data-i18n-alt="gMonetize" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="OneDrive">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -569,7 +563,7 @@
         <div class="gallery-grid">
           <figure class="gallery-item">
             <a class="gallery-link" href="https://github.com/tomandesMSH/Yaroslav-and-Esau" target="_blank" rel="noopener">
-              <img src="gallery/yae.png">
+              <img src="gallery/yae.png" alt="Hra v Construct3" data-i18n-alt="gConstruct" loading="lazy">
               <span class="gallery-link-icon" aria-hidden="true" data-label="GitHub">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07L12.5 19.5"></path></svg>
               </span>
@@ -577,14 +571,8 @@
             <figcaption class="gallery-item-caption" data-i18n="gConstruct">Hra v Construct3</figcaption>
           </figure>
           <figure class="gallery-item">
-            <img src="gallery/cisco.png">
+            <img src="gallery/cisco.png" alt="Packet Tracer" loading="lazy">
             <figcaption class="gallery-item-caption">Packet Tracer</figcaption>
-          </figure>
-          <figure class="gallery-item"> 
-            <figcaption class="gallery-item-caption"></figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <figcaption class="gallery-item-caption"></figcaption>
           </figure>
         </div>
       </div>
